@@ -11,8 +11,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 2,
@@ -26,8 +28,10 @@
     "image": "Dramatischer Seefahrer im Sonnenuntergang.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 3,
@@ -71,8 +75,10 @@
     "image": "scene_05.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “AÇILIŞ: ODYSSEUS KİMDİR?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 6,
@@ -86,8 +92,10 @@
     "image": "scene_06.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 7,
@@ -131,8 +139,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 10,
@@ -146,8 +156,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 11,
@@ -191,8 +203,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 14,
@@ -206,8 +220,10 @@
     "image": "panel_06.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “AÇILIŞ: ODYSSEUS KİMDİR?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 15,
@@ -251,8 +267,10 @@
     "image": "Dramatischer Seefahrer im Sonnenuntergang.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 18,
@@ -266,8 +284,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 19,
@@ -311,8 +331,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 22,
@@ -326,8 +348,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 23,
@@ -371,8 +395,10 @@
     "image": "scene_05.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 26,
@@ -386,8 +412,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 27,
@@ -431,8 +459,10 @@
     "image": "Epos am Lagerfeuer im Feldlager.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 30,
@@ -446,8 +476,10 @@
     "image": "Epos am Lagerfeuer im Feldlager.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 31,
@@ -491,8 +523,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 34,
@@ -506,8 +540,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 35,
@@ -551,8 +587,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 38,
@@ -566,8 +604,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 39,
@@ -611,8 +651,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 42,
@@ -626,8 +668,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 43,
@@ -671,8 +715,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 46,
@@ -686,8 +732,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 47,
@@ -731,8 +779,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 50,
@@ -746,8 +796,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 51,
@@ -791,8 +843,10 @@
     "image": "Old Homer Writing The Iliad.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 54,
@@ -806,8 +860,10 @@
     "image": "Küstenwache im goldenen Abendlicht.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 55,
@@ -851,8 +907,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 58,
@@ -866,8 +924,10 @@
     "image": "panel_14.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 59,
@@ -911,8 +971,10 @@
     "image": "panel_15.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ON YILLIK KUŞATMA” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 62,
@@ -926,8 +988,10 @@
     "image": "panel_15.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ON YILLIK KUŞATMA” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 63,
@@ -971,8 +1035,10 @@
     "image": "Old Homer Writing The Iliad.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 66,
@@ -986,8 +1052,10 @@
     "image": "Old Homer Writing The Iliad.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 67,
@@ -1031,8 +1099,10 @@
     "image": "Old Homer Writing The Iliad.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 70,
@@ -1046,8 +1116,10 @@
     "image": "Old Homer Writing The Iliad.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ON YILLIK KUŞATMA” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 71,
@@ -1091,8 +1163,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 74,
@@ -1106,8 +1180,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ON YILLIK KUŞATMA” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 75,
@@ -1151,8 +1227,10 @@
     "image": "panel_56.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 78,
@@ -1166,8 +1244,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 79,
@@ -1211,8 +1291,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 82,
@@ -1226,8 +1308,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 83,
@@ -1271,8 +1355,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 86,
@@ -1286,8 +1372,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 87,
@@ -1331,8 +1419,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 90,
@@ -1346,8 +1436,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 91,
@@ -1391,8 +1483,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 94,
@@ -1406,8 +1500,10 @@
     "image": "panel_12.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “TRUVA ATI VE ZEUS’UN YASASI” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 95,
@@ -1451,8 +1547,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 98,
@@ -1466,8 +1564,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 99,
@@ -1511,8 +1611,10 @@
     "image": "Old Homer Writing The Iliad.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 102,
@@ -1526,8 +1628,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 103,
@@ -1571,8 +1675,10 @@
     "image": "panel_04.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 106,
@@ -1586,8 +1692,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 107,
@@ -1631,8 +1739,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 110,
@@ -1646,8 +1756,10 @@
     "image": "panel_05.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 111,
@@ -1691,8 +1803,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 114,
@@ -1706,8 +1820,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 115,
@@ -1751,8 +1867,10 @@
     "image": "panel_16.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 118,
@@ -1766,8 +1884,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 119,
@@ -1811,8 +1931,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 122,
@@ -1826,8 +1948,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 123,
@@ -1871,8 +1995,10 @@
     "image": "panel_15.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 126,
@@ -1886,8 +2012,10 @@
     "image": "panel_06.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “EVE DÖNÜŞÜN İLK GÜNAHLARI” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 127,
@@ -1931,8 +2059,10 @@
     "image": "panel_07.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, İthaka ve eve dönüş temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 130,
@@ -1946,8 +2076,10 @@
     "image": "panel_16.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 131,
@@ -1991,8 +2123,10 @@
     "image": "panel_06.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Kalypso bölümünü, lotus ve unutma temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 134,
@@ -2006,8 +2140,10 @@
     "image": "panel_06.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 135,
@@ -2051,8 +2187,10 @@
     "image": "panel_17.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, mağara sahnesini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 138,
@@ -2066,8 +2204,10 @@
     "image": "panel_17.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, mağara sahnesini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 139,
@@ -2111,8 +2251,10 @@
     "image": "panel_17.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 142,
@@ -2126,8 +2268,10 @@
     "image": "panel_17.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “POLYPHEMOS: ZEKÂ ONU KURTARDI, GURURU ELE VERDİ” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 143,
@@ -2171,8 +2315,10 @@
     "image": "panel_18.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Polyphemos/Kiklop olayını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 146,
@@ -2186,8 +2332,10 @@
     "image": "panel_22.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Poseidon ve deniz tehdidini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 147,
@@ -2231,8 +2379,10 @@
     "image": "panel_18.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Polyphemos/Kiklop olayını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 150,
@@ -2246,8 +2396,10 @@
     "image": "panel_18.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 151,
@@ -2291,8 +2443,10 @@
     "image": "panel_18.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, mağara sahnesini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 154,
@@ -2306,8 +2460,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 155,
@@ -2351,8 +2507,10 @@
     "image": "panel_21.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 158,
@@ -2366,8 +2524,10 @@
     "image": "panel_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “POLYPHEMOS: ZEKÂ ONU KURTARDI, GURURU ELE VERDİ” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 159,
@@ -2411,8 +2571,10 @@
     "image": "panel_18.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Polyphemos/Kiklop olayını, mağara sahnesini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 162,
@@ -2426,8 +2588,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 163,
@@ -2471,8 +2635,10 @@
     "image": "panel_18.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Polyphemos/Kiklop olayını, koyunlarla kaçış planını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 166,
@@ -2486,8 +2652,10 @@
     "image": "panel_20.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 167,
@@ -2531,8 +2699,10 @@
     "image": "panel_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 170,
@@ -2546,8 +2716,10 @@
     "image": "panel_21.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 171,
@@ -2591,8 +2763,10 @@
     "image": "panel_21.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Poseidon ve deniz tehdidini, Polyphemos/Kiklop olayını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 174,
@@ -2606,8 +2780,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 175,
@@ -2651,8 +2827,10 @@
     "image": "panel_20.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki koyunlarla kaçış planını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 178,
@@ -2666,8 +2844,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 179,
@@ -2711,8 +2891,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 182,
@@ -2726,8 +2908,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 183,
@@ -2771,8 +2955,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 186,
@@ -2786,8 +2972,10 @@
     "image": "panel_22.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Poseidon ve deniz tehdidini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 187,
@@ -2831,8 +3019,10 @@
     "image": "panel_25.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “EVİNİ GÖRÜP YENİDEN KAYBETMEK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 190,
@@ -2846,8 +3036,10 @@
     "image": "panel_25.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, İthaka ve eve dönüş temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 191,
@@ -2891,8 +3083,10 @@
     "image": "panel_24.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki İthaka ve eve dönüş temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 194,
@@ -2906,8 +3100,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 195,
@@ -2951,8 +3147,10 @@
     "image": "panel_26.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “EVİNİ GÖRÜP YENİDEN KAYBETMEK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 198,
@@ -2966,8 +3164,10 @@
     "image": "panel_27.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 199,
@@ -3011,8 +3211,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 202,
@@ -3026,8 +3228,10 @@
     "image": "panel_26.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “EVİNİ GÖRÜP YENİDEN KAYBETMEK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 203,
@@ -3071,8 +3275,10 @@
     "image": "panel_27.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “EVİNİ GÖRÜP YENİDEN KAYBETMEK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 206,
@@ -3086,8 +3292,10 @@
     "image": "panel_29.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 207,
@@ -3131,8 +3339,10 @@
     "image": "panel_29.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 210,
@@ -3146,8 +3356,10 @@
     "image": "panel_29.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 211,
@@ -3191,8 +3403,10 @@
     "image": "panel_29.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 214,
@@ -3206,8 +3420,10 @@
     "image": "panel_29.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 215,
@@ -3251,8 +3467,10 @@
     "image": "panel_32.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Kirke bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 218,
@@ -3266,8 +3484,10 @@
     "image": "panel_32.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KİRKE’NİN ADASI: İNSAN NE ZAMAN CANAVARA DÖNÜŞÜR?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 219,
@@ -3311,8 +3531,10 @@
     "image": "panel_32.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KİRKE’NİN ADASI: İNSAN NE ZAMAN CANAVARA DÖNÜŞÜR?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 222,
@@ -3326,8 +3548,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 223,
@@ -3371,8 +3595,10 @@
     "image": "panel_33.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Kirke bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 226,
@@ -3386,8 +3612,10 @@
     "image": "panel_33.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Kirke bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 227,
@@ -3431,8 +3659,10 @@
     "image": "panel_34.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Kirke bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 230,
@@ -3446,8 +3676,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 231,
@@ -3491,8 +3723,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 234,
@@ -3506,8 +3740,10 @@
     "image": "panel_33.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KİRKE’NİN ADASI: İNSAN NE ZAMAN CANAVARA DÖNÜŞÜR?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 235,
@@ -3551,8 +3787,10 @@
     "image": "panel_32.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, yay yarışmasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 238,
@@ -3566,8 +3804,10 @@
     "image": "panel_32.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 239,
@@ -3611,8 +3851,10 @@
     "image": "panel_35.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 242,
@@ -3626,8 +3868,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 243,
@@ -3671,8 +3915,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ÖLÜLERLE KONUŞMAK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 246,
@@ -3686,8 +3932,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ÖLÜLERLE KONUŞMAK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 247,
@@ -3731,8 +3979,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 250,
@@ -3746,8 +3996,10 @@
     "image": "panel_37.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ÖLÜLERLE KONUŞMAK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 251,
@@ -3791,8 +4043,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 254,
@@ -3806,8 +4060,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 255,
@@ -3851,8 +4107,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 258,
@@ -3866,8 +4124,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 259,
@@ -3911,8 +4171,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 262,
@@ -3926,8 +4188,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ÖLÜLERLE KONUŞMAK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 263,
@@ -3971,8 +4235,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, ölüler dünyası ve kayıp temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 266,
@@ -3986,8 +4252,10 @@
     "image": "panel_36.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 267,
@@ -4031,8 +4299,10 @@
     "image": "panel_38.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ÖLÜLERLE KONUŞMAK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 270,
@@ -4046,8 +4316,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 271,
@@ -4091,8 +4363,10 @@
     "image": "scene_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Sirenler bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 274,
@@ -4106,8 +4380,10 @@
     "image": "scene_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 275,
@@ -4151,8 +4427,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 278,
@@ -4166,8 +4444,10 @@
     "image": "scene_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 279,
@@ -4211,8 +4491,10 @@
     "image": "scene_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Sirenler bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 282,
@@ -4226,8 +4508,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 283,
@@ -4271,8 +4555,10 @@
     "image": "scene_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Sirenler bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 286,
@@ -4286,8 +4572,10 @@
     "image": "scene_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Sirenler bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 287,
@@ -4331,8 +4619,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 290,
@@ -4346,8 +4636,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 291,
@@ -4391,8 +4683,10 @@
     "image": "panel_39.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Kharybdis girdabını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 294,
@@ -4406,8 +4700,10 @@
     "image": "panel_39.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Kharybdis girdabını, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 295,
@@ -4451,8 +4747,10 @@
     "image": "panel_40.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Skylla tehlikesini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 298,
@@ -4466,8 +4764,10 @@
     "image": "panel_40.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 299,
@@ -4511,8 +4811,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 302,
@@ -4526,8 +4828,10 @@
     "image": "panel_41.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Helios’un kutsal sığırlarını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 303,
@@ -4571,8 +4875,10 @@
     "image": "panel_41.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KENDİ AKLINDAN KORUNMAK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 306,
@@ -4586,8 +4892,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 307,
@@ -4631,8 +4939,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 310,
@@ -4646,8 +4956,10 @@
     "image": "panel_41.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Helios’un kutsal sığırlarını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 311,
@@ -4691,8 +5003,10 @@
     "image": "panel_44.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KENDİ AKLINDAN KORUNMAK” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 314,
@@ -4706,8 +5020,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 315,
@@ -4751,8 +5067,10 @@
     "image": "panel_46.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Kalypso bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 318,
@@ -4766,8 +5084,10 @@
     "image": "panel_46.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KALYPSO: HAPİSHANE Mİ, SIĞINAK MI?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 319,
@@ -4811,8 +5131,10 @@
     "image": "panel_49.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 322,
@@ -4826,8 +5148,10 @@
     "image": "panel_48.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Kalypso bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 323,
@@ -4871,8 +5195,10 @@
     "image": "panel_47.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, lotus ve unutma temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 326,
@@ -4886,8 +5212,10 @@
     "image": "panel_46.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Kalypso bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 327,
@@ -4931,8 +5259,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 330,
@@ -4946,8 +5276,10 @@
     "image": "panel_46.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Kalypso bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 331,
@@ -4991,8 +5323,10 @@
     "image": "panel_47.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Kirke bölümünü doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 334,
@@ -5006,8 +5340,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 335,
@@ -5051,8 +5387,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 338,
@@ -5066,8 +5404,10 @@
     "image": "panel_49.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Poseidon ve deniz tehdidini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 339,
@@ -5111,8 +5451,10 @@
     "image": "panel_12.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 342,
@@ -5126,8 +5468,10 @@
     "image": "panel_12.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “ODYSSEUS KENDİ HİKÂYESİNİ Mİ ANLATIYOR?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 343,
@@ -5171,8 +5515,10 @@
     "image": "panel_12.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 346,
@@ -5186,8 +5532,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 347,
@@ -5231,8 +5579,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 350,
@@ -5246,8 +5596,10 @@
     "image": "panel_13.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 351,
@@ -5291,8 +5643,10 @@
     "image": "panel_13.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 354,
@@ -5306,8 +5660,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 355,
@@ -5351,8 +5707,10 @@
     "image": "panel_12.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki İthaka ve eve dönüş temasını, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 358,
@@ -5366,8 +5724,10 @@
     "image": "panel_50.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, deniz yolculuğunu doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 359,
@@ -5411,8 +5771,10 @@
     "image": "panel_50.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 362,
@@ -5426,8 +5788,10 @@
     "image": "panel_51.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Polyphemos/Kiklop olayını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 363,
@@ -5471,8 +5835,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 366,
@@ -5486,8 +5852,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 367,
@@ -5531,8 +5899,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 370,
@@ -5546,8 +5916,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 371,
@@ -5591,8 +5963,10 @@
     "image": "panel_55.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 374,
@@ -5606,8 +5980,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 375,
@@ -5651,8 +6027,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 378,
@@ -5666,8 +6044,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 379,
@@ -5711,8 +6091,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 382,
@@ -5726,8 +6108,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 383,
@@ -5771,8 +6155,10 @@
     "image": "panel_51.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 386,
@@ -5786,8 +6172,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 387,
@@ -5831,8 +6219,10 @@
     "image": "panel_54.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Telemakhos’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 390,
@@ -5846,8 +6236,10 @@
     "image": "panel_54.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Telemakhos’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 391,
@@ -5891,8 +6283,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 394,
@@ -5906,8 +6300,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 395,
@@ -5951,8 +6347,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 398,
@@ -5966,8 +6364,10 @@
     "image": "panel_59.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 399,
@@ -6011,8 +6411,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 402,
@@ -6026,8 +6428,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 403,
@@ -6071,8 +6475,10 @@
     "image": "panel_51.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, yay yarışmasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 406,
@@ -6086,8 +6492,10 @@
     "image": "panel_54.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Telemakhos’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 407,
@@ -6131,8 +6539,10 @@
     "image": "panel_54.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Telemakhos’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 410,
@@ -6146,8 +6556,10 @@
     "image": "panel_59.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “DİLENCİ, KÖPEK VE YAY” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 411,
@@ -6191,8 +6603,10 @@
     "image": "panel_59.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “DİLENCİ, KÖPEK VE YAY” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 414,
@@ -6206,8 +6620,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 415,
@@ -6251,8 +6667,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 418,
@@ -6266,8 +6684,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 419,
@@ -6311,8 +6731,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 422,
@@ -6326,8 +6748,10 @@
     "image": "panel_57.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 423,
@@ -6371,8 +6795,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 426,
@@ -6386,8 +6812,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 427,
@@ -6431,8 +6859,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 430,
@@ -6446,8 +6876,10 @@
     "image": "panel_60.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 431,
@@ -6491,8 +6923,10 @@
     "image": "panel_56.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Athena’yı doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 434,
@@ -6506,8 +6940,10 @@
     "image": "panel_56.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 435,
@@ -6551,8 +6987,10 @@
     "image": "panel_60.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Penelope’yi doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 438,
@@ -6566,8 +7004,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 439,
@@ -6611,8 +7051,10 @@
     "image": "panel_50.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 442,
@@ -6626,8 +7068,10 @@
     "image": "Dramatischer Seefahrer im Sonnenuntergang.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 443,
@@ -6671,8 +7115,10 @@
     "image": "Dramatischer Seefahrer im Sonnenuntergang.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 446,
@@ -6686,8 +7132,10 @@
     "image": "panel_56.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 447,
@@ -6731,8 +7179,10 @@
     "image": "Dramatischer Seefahrer im Sonnenuntergang.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 450,
@@ -6746,8 +7196,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 451,
@@ -6791,8 +7243,10 @@
     "image": "Old Homer Writing The Iliad.png",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 454,
@@ -6806,8 +7260,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 455,
@@ -6851,8 +7307,10 @@
     "image": "panel_19.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Polyphemos/Kiklop olayını, mağara sahnesini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 458,
@@ -6866,8 +7324,10 @@
     "image": "panel_21.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Poseidon ve deniz tehdidini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 459,
@@ -6911,8 +7371,10 @@
     "image": "panel_39.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Skylla tehlikesini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 462,
@@ -6926,8 +7388,10 @@
     "image": "panel_39.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KAHRAMAN MI, DÜZENBAZ MI?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 463,
@@ -6971,8 +7435,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 466,
@@ -6986,8 +7452,10 @@
     "image": "panel_26.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Helios’un kutsal sığırlarını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 467,
@@ -7031,8 +7499,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Troya/Truva bağlamını, tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 470,
@@ -7046,8 +7516,10 @@
     "image": "panel_03.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, savaş atmosferini doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 471,
@@ -7091,8 +7563,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 474,
@@ -7106,8 +7580,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki Odysseus’u doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 475,
@@ -7151,8 +7627,10 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını, yay yarışmasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 478,
@@ -7166,8 +7644,10 @@
     "image": "panel_02.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 479,
@@ -7211,8 +7691,10 @@
     "image": "panel_59.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, “KAHRAMAN MI, DÜZENBAZ MI?” bölümünün mekânını, karakterini veya duygusal tonunu destekliyor ve cümlenin anlamıyla çelişmiyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 482,
@@ -7226,8 +7708,10 @@
     "image": "BLACK / NEW IMAGE NEEDED",
     "review_status": "YENİ GÖRSEL GEREKLİ",
     "reason": "Kütüphanedeki mevcut görseller arasında bu cümleyi doğrudan ve yanlış çağrışım yaratmadan anlatan yeterince uygun bir görsel bulunmadığı için yeni görsel gerekli.",
-    "motion": "zoom_out",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   },
   {
     "scene": 483,
@@ -7271,7 +7755,9 @@
     "image": "panel_01.jpg",
     "review_status": "MEVCUT GÖRSEL KULLANILABİLİR",
     "reason": "Görsel, cümledeki tahta at veya hile temasını doğrudan destekliyor; anlatılan kişi/olayla çelişen bir unsur taşımıyor.",
-    "motion": "zoom_in",
-    "transition": "crossfade"
+    "motion": "static",
+    "transition": "crossfade",
+    "focus_x": 0.5,
+    "focus_y": 0.5
   }
 ]
